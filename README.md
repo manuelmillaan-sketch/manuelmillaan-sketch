@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Manuel Millán Arroyo, estudiante de Desarrollo de Aplicaciones Web en Málaga" width="100%" />
+  <img src="assets/header-sql.svg" alt="Manuel Millán Arroyo, estudiante de Desarrollo de Aplicaciones Web en Málaga" width="100%" />
 </p>
 
 <p align="center">
