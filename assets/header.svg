@@ -1,58 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" role="img" aria-label="Manuel Millán Arroyo">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="392" viewBox="0 0 840 392" role="img" aria-label="Manuel Millán Arroyo: Desarrollo de Aplicaciones Web · Málaga">
   <style>
-    .bg { fill: #0d1117; }
-    .name { font: 700 48px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; letter-spacing: -0.5px; }
-    .code { font: 500 23px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
-    .num { font: 500 23px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #484f58; }
-    .kw { fill: #ff7b72; } .ty { fill: #ffa657; } .str { fill: #a5d6ff; } .pl { fill: #c9d1d9; } .nu { fill: #79c0ff; }
-    .cursor { fill: #58a6ff; }
-    .status { font: 500 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
-    .dot { fill: #58a6ff; }
-    .ring { fill: none; stroke: #58a6ff; stroke-width: 2; transform-origin: 56px 280px; animation: ping 1.8s ease-out infinite; }
+    .name { font: 800 46px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #ffffff; letter-spacing: -0.5px; }
+    .sub { font: 500 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #9ec5ff; }
+    .prompt { font: 700 20px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #4fa3ff; }
+    .q { font: 500 20px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #ffffff; }
+    .kw { fill: #4fa3ff; }
+    .th { font: 700 16px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #9ec5ff; text-transform: uppercase; letter-spacing: 1px; }
+    .td { font: 500 17px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; fill: #c9d6ea; }
+    .val { fill: #ffffff; }
+    .cur { fill: #4fa3ff; }
     .blink { animation: blink 1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
-    @keyframes ping { from { transform: scale(.6); opacity: .9; } to { transform: scale(2.2); opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .ring, .blink { animation: none; } }
+    @media (prefers-reduced-motion: reduce) { .blink { animation: none; } }
   </style>
-  <defs>
-    <radialGradient id="g" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="frame"><rect width="840" height="320" rx="14"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect class="bg" width="840" height="320" rx="14"/>
-    <circle cx="740" cy="-70" r="160" fill="url(#g)"/>
-  </g>
-  <text x="48" y="80" class="name">Manuel Millán Arroyo</text>
-
-  <text x="48" y="132" class="num">1</text>
-  <text x="88" y="132" class="code"><tspan class="ty">String</tspan><tspan class="pl"> ciclo = </tspan><tspan class="str">"Desarrollo de Aplicaciones Web"</tspan><tspan class="pl">;</tspan></text>
-  <rect class="bg" x="754.6" y="109" width="696.6" height="34">
-    <animate attributeName="x" values="88;88;754.6;754.6;88;88" keyTimes="0;0.0377;0.1887;0.9434;0.9434;1" dur="15.9s" repeatCount="indefinite"/>
-  </rect>
-  <text x="48" y="166" class="num">2</text>
-  <text x="88" y="166" class="code"><tspan class="ty">String</tspan><tspan class="pl">[] lenguajes = {</tspan><tspan class="str">"Java"</tspan><tspan class="pl">, </tspan><tspan class="str">"HTML"</tspan><tspan class="pl">, </tspan><tspan class="str">"CSS"</tspan><tspan class="pl">, </tspan><tspan class="str">"JS"</tspan><tspan class="pl">};</tspan></text>
-  <rect class="bg" x="796.1" y="143" width="738.1" height="34">
-    <animate attributeName="x" values="88;88;796.1;796.1;88;88" keyTimes="0;0.2107;0.3711;0.9434;0.9434;1" dur="15.9s" repeatCount="indefinite"/>
-  </rect>
-  <text x="48" y="200" class="num">3</text>
-  <text x="88" y="200" class="code"><tspan class="ty">String</tspan><tspan class="pl"> objetivo = </tspan><tspan class="str">"Bases de datos"</tspan><tspan class="pl">;</tspan></text>
-  <rect class="bg" x="574.6" y="177" width="516.6" height="34">
-    <animate attributeName="x" values="88;88;574.6;574.6;88;88" keyTimes="0;0.3931;0.5031;0.9434;0.9434;1" dur="15.9s" repeatCount="indefinite"/>
-  </rect>
-  <text x="48" y="234" class="num">4</text>
-  <text x="88" y="234" class="code"><tspan class="kw">boolean</tspan><tspan class="pl"> buscandoPracticas = </tspan><tspan class="nu">true</tspan><tspan class="pl">;</tspan></text>
-  <rect class="bg" x="546.9" y="211" width="488.9" height="34">
-    <animate attributeName="x" values="88;88;546.9;546.9;88;88" keyTimes="0;0.5252;0.6289;0.9434;0.9434;1" dur="15.9s" repeatCount="indefinite"/>
-  </rect>
-
-  <g class="blink"><rect class="cursor" x="548.9" y="214" width="12" height="25">
-    <animate attributeName="x" values="88;88;754.6;88;796.1;88;574.6;88;546.9;546.9;88;88" keyTimes="0.0000;0.0377;0.1887;0.2107;0.3711;0.3931;0.5031;0.5252;0.6289;0.9434;0.9434;1.0000" dur="15.9s" repeatCount="indefinite"/>
-    <animate attributeName="y" values="112;112;112;146;146;180;180;214;214;214;112;112" keyTimes="0.0000;0.0377;0.1887;0.2107;0.3711;0.3931;0.5031;0.5252;0.6289;0.9434;0.9434;1.0000" dur="15.9s" repeatCount="indefinite" calcMode="discrete"/>
-  </rect></g>
-  <circle class="ring" cx="56" cy="280" r="7"/>
-  <circle class="dot" cx="56" cy="280" r="6"/>
-  <text x="74" y="286" class="status">Disponible para prácticas · Málaga</text>
+  <rect width="840" height="392" rx="14" fill="#0b1f3a"/>
+  <path d="M 590 0 L 826 0 Q 840 0 840 14 L 840 120 Z" fill="#1f4e8c"/>
+  <path d="M 720 0 L 826 0 Q 840 0 840 14 L 840 56 Z" fill="#4fa3ff" opacity="0.55"/>
+  <path d="M 0 322 L 0 378 Q 0 392 14 392 L 90 392 Z" fill="#1f4e8c"/>
+  <text x="48" y="78" class="name">Manuel Millán Arroyo</text>
+  <text x="48" y="110" class="sub">Desarrollo de Aplicaciones Web · Málaga</text>
+  <text x="48" y="166" class="prompt">mysql&gt;</text>
+  <text x="132.3" y="166" class="q"><tspan class="kw">SELECT</tspan> * <tspan class="kw">FROM</tspan> perfil;</text>
+  <rect x="48" y="186" width="744" height="34" fill="#163563"/><line x1="48" y1="220" x2="792" y2="220" stroke="#2d4a7a"/><text x="62" y="209" class="th">campo</text><text x="244" y="209" class="th ">valor</text><line x1="48" y1="254" x2="792" y2="254" stroke="#2d4a7a"/><text x="62" y="243" class="td">estudios</text><text x="244" y="243" class="td val">Técnico Superior en DAW · Medac Nova</text><line x1="48" y1="288" x2="792" y2="288" stroke="#2d4a7a"/><text x="62" y="277" class="td">lenguajes</text><text x="244" y="277" class="td val">Java, HTML5, CSS3, JavaScript, SQL</text><line x1="48" y1="322" x2="792" y2="322" stroke="#2d4a7a"/><text x="62" y="311" class="td">objetivo</text><text x="244" y="311" class="td val">Diseño y gestión de bases de datos</text><line x1="48" y1="356" x2="792" y2="356" stroke="#2d4a7a"/><text x="62" y="345" class="td">estado</text><text x="244" y="345" class="td val">Buscando prácticas (FCT)</text>
+  <rect x="48" y="186" width="744" height="170" fill="none" stroke="#2d4a7a" rx="4"/><line x1="230" y1="186" x2="230" y2="356" stroke="#2d4a7a"/>
+  <rect fill="#0b1f3a" x="860" y="146" width="284.8" height="30"><animate attributeName="x" values="130.3;130.3;387.1;860;860;130.3;130.3" keyTimes="0;0.0545;0.1786;0.1795;0.9086;0.9086;1" dur="11.0s" repeatCount="indefinite"/></rect><rect fill="#0b1f3a" x="860" y="185" width="750" height="36"><animate attributeName="x" values="46;46;840;860;860;46;46" keyTimes="0;0.2195;0.2468;0.2477;0.9086;0.9086;1" dur="11.0s" repeatCount="indefinite"/></rect><rect fill="#0b1f3a" x="860" y="219" width="750" height="36"><animate attributeName="x" values="46;46;840;860;860;46;46" keyTimes="0;0.2486;0.2759;0.2768;0.9086;0.9086;1" dur="11.0s" repeatCount="indefinite"/></rect><rect fill="#0b1f3a" x="860" y="253" width="750" height="36"><animate attributeName="x" values="46;46;840;860;860;46;46" keyTimes="0;0.2777;0.3050;0.3059;0.9086;0.9086;1" dur="11.0s" repeatCount="indefinite"/></rect><rect fill="#0b1f3a" x="860" y="287" width="750" height="36"><animate attributeName="x" values="46;46;840;860;860;46;46" keyTimes="0;0.3068;0.3341;0.3350;0.9086;0.9086;1" dur="11.0s" repeatCount="indefinite"/></rect><rect fill="#0b1f3a" x="860" y="321" width="750" height="36"><animate attributeName="x" values="46;46;840;860;860;46;46" keyTimes="0;0.3359;0.3632;0.3641;0.9086;0.9086;1" dur="11.0s" repeatCount="indefinite"/></rect>
+  <g class="blink"><rect class="cur" x="389.1" y="149" width="11" height="22"><animate attributeName="x" values="132.3;132.3;389.1;389.1;132.3;132.3" keyTimes="0;0.0545;0.1786;0.9086;0.9086;1" dur="11.0s" repeatCount="indefinite"/></rect></g>
 </svg>
