@@ -64,5 +64,5 @@ Programas de consola en Java, en el repositorio [manuelmillaan](https://github.c
 ## Contacto
 
 <p align="center">
-  <a href="mailto:manuelmillaan@gmail.com"><img src="https://img.shields.io/badge/manuelmillaan@gmail.com-1F4E8C?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo: manuelmillaan@gmail.com" /></a> <a href="https://github.com/manuelmillaan-sketch"><img src="https://img.shields.io/badge/GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:manuelmillaan@gmail.com"><img src="https://img.shields.io/badge/manuelmillaan@gmail.com-1F4E8C?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo: manuelmillaan@gmail.com" /></a> <a href="https://github.com/manuelmillaan-sketch"><img src="https://img.shields.io/badge/GitHub-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <a href="Manuel_Millan_Arroyo_CV.pdf"><img src="https://img.shields.io/badge/Currículum-PDF-0B1F3A?style=for-the-badge&labelColor=1F4E8C" alt="Currículum en PDF" /></a>
 </p>
