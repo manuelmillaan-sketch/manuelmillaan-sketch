@@ -8,15 +8,15 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/SQL-1F4E8C?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML 5" />  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /> 
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code" /> <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" /> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge" alt="VS Code" /> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 </p>
 
 ## Sobre mí
 
-Me estoy formando como desarrollador web en Davante Medac Nova (Málaga). Programo en Java, construyo interfaces con HTML5, CSS3 y JavaScript y trabajo con control de versiones en Git y GitHub sobre Linux Ubuntu. El área en la que quiero especializarme son las bases de datos: diseñarlas, mantenerlas y sacar de ellas la información que necesita una empresa.
+Me estoy formando como desarrollador web en Davante Medac Nova (Málaga). Programo en Java, construyo interfaces con HTML5 y JavaScript y trabajo con control de versiones en Git y GitHub sobre Linux Ubuntu. El área en la que quiero especializarme son las bases de datos: diseñarlas, mantenerlas y sacar de ellas la información que necesita una empresa.
 
 Actualmente busco **prácticas (FCT)** en Málaga.
 
@@ -30,7 +30,7 @@ Actualmente busco **prácticas (FCT)** en Málaga.
 | --- | --- |
 | Bases de datos | Diseño de bases de datos relacionales |
 | Programación | Java |
-| Front-end | HTML5, CSS3 y JavaScript |
+| Front-end | HTML5,  y JavaScript |
 | Control de versiones | Git y GitHub |
 | Entorno | Visual Studio Code y Linux Ubuntu |
 
